@@ -24,4 +24,4 @@ This is a C# based repository that produces several CLIs that are used by custom
 4. Write unit tests for new functionality.
 5. When making changes that would impact our users (e.g. new features or bug fixes), add a bullet point to `RELEASENOTES.md` with a user friendly brief description of the change
 6. Never silently swallow exceptions.
-7. If an exception is expected/understood and we can give a helpful user-friendly message, then throw an OctoshiftCliException with a user-friendly message. Otherwise let the exception bubble up and the top-level exception handler will log and handle it appropriately.
+7. For optional startup GitHub-status and latest-version check failures, log a warning and verbose exception details and continue. For other failures, if an exception is expected/understood and we can give a helpful user-friendly message, then throw an OctoshiftCliException with a user-friendly message. Otherwise let the exception bubble up and the top-level exception handler will log and handle it appropriately.
